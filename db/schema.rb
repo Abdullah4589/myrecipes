@@ -1,4 +1,3 @@
-# encoding: UTF-8
 # This file is auto-generated from the current state of the database. Instead
 # of editing this file, please use the migrations feature of Active Record to
 # incrementally modify your database, and then regenerate this schema definition.
@@ -11,15 +10,15 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema.define(version: 20160307231938) do
+ActiveRecord::Schema.define(version: 2016_03_07_231938) do
 
   create_table "chefs", force: :cascade do |t|
-    t.string   "chefname"
-    t.string   "email"
+    t.string "chefname"
+    t.string "email"
     t.datetime "created_at"
     t.datetime "updated_at"
-    t.string   "password_digest"
-    t.boolean  "admin",           default: false
+    t.string "password_digest"
+    t.boolean "admin", default: false
   end
 
   create_table "ingredients", force: :cascade do |t|
@@ -27,9 +26,9 @@ ActiveRecord::Schema.define(version: 20160307231938) do
   end
 
   create_table "likes", force: :cascade do |t|
-    t.boolean  "like"
-    t.integer  "chef_id"
-    t.integer  "recipe_id"
+    t.boolean "like"
+    t.integer "chef_id"
+    t.integer "recipe_id"
     t.datetime "created_at"
     t.datetime "updated_at"
   end
@@ -45,13 +44,13 @@ ActiveRecord::Schema.define(version: 20160307231938) do
   end
 
   create_table "recipes", force: :cascade do |t|
-    t.string   "name"
-    t.text     "summary"
-    t.text     "description"
+    t.string "name"
+    t.text "summary"
+    t.text "description"
     t.datetime "created_at"
     t.datetime "updated_at"
-    t.integer  "chef_id"
-    t.string   "picture"
+    t.integer "chef_id"
+    t.string "picture"
   end
 
   create_table "styles", force: :cascade do |t|

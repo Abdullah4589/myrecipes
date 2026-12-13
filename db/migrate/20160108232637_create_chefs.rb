@@ -1,4 +1,4 @@
-class CreateChefs < ActiveRecord::Migration
+class CreateChefs < ActiveRecord::Migration[4.2]
   def change
     create_table :chefs do |t|
       t.string :chefname

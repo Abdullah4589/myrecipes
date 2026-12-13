@@ -24,10 +24,10 @@ gem 'jbuilder', '~> 2.8', '>= 2.8.0'
 gem 'sdoc', '~> 1.0.0', group: :doc
 gem 'carrierwave', '1.3.2'
 gem 'mini_magick', '4.9.4'
-gem 'will_paginate', '3.0.7'
+gem 'will_paginate', '~> 3.1'
 gem 'bootstrap-will_paginate', '0.0.10'
 # Use ActiveModel has_secure_password
-gem 'bcrypt', '3.1.7'
+gem 'bcrypt', '~> 3.1.7'
 gem  'fog', '1.37.0'
 
 # Use Unicorn as the app server
@@ -42,6 +42,8 @@ group :development, :test do
   # Use sqlite3 as the database for Active Record
   gem 'sqlite3'
   gem 'pry'
+  gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw]
+  gem 'json', '>= 2.19', '< 3.0'
 end
 
 group :production do
